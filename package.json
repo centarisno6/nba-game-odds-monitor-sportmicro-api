@@ -1,0 +1,31 @@
+{
+  "name": "nba-game-odds-monitor-sportmicro-api",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "serve": "vite preview",
+    "test": "vitest run",
+    "lint": "eslint . --ext .ts,.tsx"
+  },
+  "dependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.0",
+    "@testing-library/jest-dom": "latest",
+    "@testing-library/react": "latest",
+    "@typescript-eslint/eslint-plugin": "^8.56.0",
+    "@typescript-eslint/parser": "^8.56.0",
+    "@vitejs/plugin-react": "latest",
+    "autoprefixer": "^10.0.0",
+    "eslint": "^10.17.0",
+    "jsdom": "^26.1.0",
+    "postcss": "^8.0.0",
+    "tailwindcss": "^2.2.0",
+    "vite": "^8.0.0",
+    "vitest": "latest"
+  }
+}
